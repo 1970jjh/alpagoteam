@@ -4,7 +4,8 @@ import { GameState, Member, AccessLog } from './types';
 
 // Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyCSKxaIvU3EJYYD4P9rikrn4T3NTM82Zz8",
+  // 키를 저장소에 직접 적지 않습니다. Vercel 환경변수 VITE_FIREBASE_API_KEY 에 등록하세요.
+  apiKey: (import.meta as any).env.VITE_FIREBASE_API_KEY || '',
   authDomain: "collective-intelligence-jjh.firebaseapp.com",
   databaseURL: "https://collective-intelligence-jjh-default-rtdb.asia-southeast1.firebasedatabase.app",
   projectId: "collective-intelligence-jjh",
